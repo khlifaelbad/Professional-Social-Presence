@@ -114,12 +114,12 @@ Invite people to events you’re aware of
 Each person you meet on Twitter or through LinkedIn could be someone who helps you in future professional endeavors
 # Quiz questions
   ### Question #0
-  `Why is having a professional social media presence important? (Choose all that apply)`
-  |x| To stay up to date
-  | | To meet famous people
-  | | To expand your dating pool
-  |x| To show your personality
-  |x| Networking
+  `Why is having a professional social media presence important? (Choose all that apply)`:
+  - |x| To stay up to date
+  - | | To meet famous people
+  - | | To expand your dating pool
+  - |x| To show your personality
+  - |x| Networking
   ### Question #1
   `What makes a good profile picture? (Choose all that apply)`
   It shows your personality
