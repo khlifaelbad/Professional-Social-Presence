@@ -135,5 +135,5 @@ Each person you meet on Twitter or through LinkedIn could be someone who helps y
   Mention your favorite food
   ### Question #3
   `Which of the following platforms should you post a blog you’ve written? (Choose all that apply)`
-  LinkedIn
-  Twitter
+  `| x |` LinkedIn
+  `| x |` Twitter
