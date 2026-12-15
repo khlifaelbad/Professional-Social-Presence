@@ -27,16 +27,16 @@ Whether or not you’re employed, LinkedIn is a great platform to share articles
 
 Many of our students find that posting on LinkedIn consistently is the key to getting engagement on the platform. Making it a goal to post a blog once a month is a sure way to get practice writing technically while also getting your name on people’s radars!
 
-## Branding for Coders
-### What is a Brand?
+# Branding for Coders
+## What is a Brand?
 A brand has 2 key parts:
 
 - Emotional, instantaneous, conscious or unconscious reaction to thinking about a particular company or group
-** A Brand is a person’s gut feeling about a product, service or company **
-** It is not what you say it is, it is what they say it is **
+**A Brand is a person’s gut feeling about a product, service or company**
+**It is not what you say it is, it is what they say it is**
 - The distinct look, feel, and voice a company or group uses to reflect its identity and mission statement
-** OK brand - Visually consistent look and approach **
-** Fantastic brand - permeates everything, drives decisions, is the organization’s DNA, and becomes a brand promise to people internally and externally **
+**OK brand - Visually consistent look and approach**
+**Fantastic brand - permeates everything, drives decisions, is the organization’s DNA, and becomes a brand promise to people internally and externally**
 ### Example of Well-Known Brands
 Viewing the images below, we know the companies they represent because of the brands they have built. Whether you like them or not, they usually invoke some sort of opinion and they strive to have consistent branding.
 
@@ -62,11 +62,12 @@ While a student or looking for opportunities, a great way to build up a professi
 ## A Word of Advice
 When employed, always keep your employer’s brand in mind. The text “my opinions do not reflect those of my employer” in your social media bios will not save you if you post something that goes against your company’s Code of Conduct or other policies!
 
-## Profile Pics, Cover Images, and Bios - Oh My!
+# Profile Pics, Cover Images, and Bios - Oh My!
 Profile Pictures
 Profile pictures, ideally, are a photo of yourself as humans are quicker at pictographic processing than textual processing. A good picture will become your icon and help with identifiability.
 
-When choosing a profile picture, think about your personal brand. Are you calm and professional? Outgoing and like outdoors? Love art or music? Pick a picture that works for you and makes you identifiable. Ask, “does this image reflect well on what makes me special”, and “if an employer saw this image, would they want to interview me?”.
+When choosing a profile picture, think about your personal brand. Are you calm and professional? Outgoing and like outdoors? Love art or music?
+Pick a picture that works for you and makes you identifiable. Ask, “does this image reflect well on what makes me special”, and “if an employer saw this image, would they want to interview me?”.
 
 To get the best quality, you should use a high resolution image, at least 00400 pixels with a final size less than 2MB.
 
@@ -80,21 +81,21 @@ Sharp, high resolution photos matter here, so use high quality images.
 ## Personal Bio
 Personal Bios are a great way to share a taste of who you are and what your passions are. Your bio should reflect the content users should expect to see you sharing.
 
-Do’s
-For your display name, use your full name to help with discovery
-Use complete sentences
-Let your personality shine
-Share about what you do, or what you want to do, professionally
-Mention your school, or later your job, with their handle (eg: @holbertonschool on Twitter)
-Link to your github, portfolio site, or similar
+- Do’s
+- For your display name, use your full name to help with discovery
+- Use complete sentences
+- Let your personality shine
+- Share about what you do, or what you want to do, professionally
+- Mention your school, or later your job, with their handle (eg: @holbertonschool on Twitter)
+- Link to your github, portfolio site, or similar
 Don’t’s
-Leave the bio blank
-Leave the location blank
-Use bad language
-Make spelling mistakes
+- Leave the bio blank
+- Leave the location blank
+- Use bad language
+- Make spelling mistakes
 # An Example from our Co-Founder
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCghoC7F55sDCZnP6PyDD1y4lxFfEVEsmnBw&s)
-## Getting Started
+# Getting Started
 So, you’ve got all this information about professional social media presence, but do you know where to start?
 
 If the answer is “no”, don’t worry, here are some tips to help build and maintain your professional social media presence!
@@ -114,26 +115,26 @@ Invite people to events you’re aware of
 Each person you meet on Twitter or through LinkedIn could be someone who helps you in future professional endeavors
 # Quiz questions
   ### Question #0
-  `Why is having a professional social media presence important? (Choose all that apply)`:
-  |x| To stay up to date
-  || To meet famous people
-  || To expand your dating pool
-  |x| To show your personality
-  |x| Networking
+  ```Why is having a professional social media presence important? (Choose all that apply)```:
+  - [x] To stay up to date
+  - [ ] To meet famous people
+  - [ ] To expand your dating pool
+  - [x] To show your personality
+  - [x] Networking
   ### Question #1
   `What makes a good profile picture? (Choose all that apply)`
-  It shows your personality
-  You're wearing your favorite color
-  It shows your face (when possible)
+  - [ ] It shows your personality
+  - [ ] You're wearing your favorite color
+  - [x] It shows your face (when possible)
   ### Question #2
   `What should you include in your personal bio? (Choose all that apply)`
-  Nothing
-  Talk poorly about your previous team/work
-  Mention a passion topic
-  Mention your school/work
-  Mention what you do professionally
-  Mention your favorite food
+  - [ ] Nothing
+  - [ ] Talk poorly about your previous team/work
+  - [x] Mention a passion topic
+  - [x] Mention your school/work
+  - [x] Mention what you do professionally
+  - [ ] Mention your favorite food
   ### Question #3
   `Which of the following platforms should you post a blog you’ve written? (Choose all that apply)`
-  `| x |` LinkedIn
-  `| x |` Twitter
+  - [x] LinkedIn
+  - [x] Twitter
